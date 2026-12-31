@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/projects/happy%20new/app/layout.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\r\nimport \"./globals.css\";\r\n\r\nexport const metadata: Metadata = {\r\n  title: \"Happy New Year 2027\",\r\n  description:\r\n    \"Cheers to 2027! Wishing my favorite people a bright, healthy, and joyful new year. So grateful for you all!\",\r\n};\r\n\r\nexport default function RootLayout({\r\n  children,\r\n}: Readonly<{ children: React.ReactNode }>) {\r\n  return (\r\n    <html lang=\"en\" suppressHydrationWarning>\r\n      <body>{children}</body>\r\n    </html>\r\n  );\r\n}\r\n"],"names":["metadata","title","description","RootLayout","children","lang","suppressHydrationWarning"],"mappings":";;;;;;;;;AAGO,MAAMA,WAAqB;IAChCC,OAAO;IACPC,aACE;AACJ;AAEe,SAASC,WAAW,EACjCC,QAAQ,EACgC;IACxC,qBACE,8OAAC;QAAKC,MAAK;QAAKC,wBAAwB;kBACtC,cAAA,8OAAC;sBAAMF;;;;;;;;;;;AAGb"}},
+    {"offset": {"line": 36, "column": 0}, "map": {"version":3,"sources":["file:///C:/projects/happy%20new/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,4HACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}
